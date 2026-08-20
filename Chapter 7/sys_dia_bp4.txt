@@ -1,0 +1,7 @@
+Joe Bloggs;51;85
+Josephine Bloggs;88;141
+Zhang San;67;95
+Anders Andersen;77;111
+Erika Mustermann;68;115
+Ola Nordmann;99;171
+Jan Kowalski;80;121

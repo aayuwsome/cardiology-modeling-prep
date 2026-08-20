@@ -1,0 +1,8 @@
+BP data
+Sys 51 Dia 85
+Sys 88 Dia 141
+Sys 67 Dia 95
+Sys 77 Dia 111
+Sys 68 Dia 115
+Sys 99 Dia 171
+Sys 80 Dia 121

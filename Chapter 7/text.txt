@@ -1,0 +1,5 @@
+In Section 1.9 we introduced some MATLAB commands that can be used to
+perform loading and saving of data from/to external files. This type of
+operation is very common, particularly when you are dealing with complex
+programs that need to process large amounts of data. In this section we
+will look in more detail at the issue of file input/output.

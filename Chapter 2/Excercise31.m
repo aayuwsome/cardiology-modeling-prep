@@ -1,0 +1,10 @@
+array1 = ['2.3'];
+array2 = ['e'];
+array3 = ['0.7'];
+array4 = ['X.3'];
+array5 = ['1.3e+02'];
+a = str2double(array1)
+b = str2double(array2)
+c = str2double(array3)
+d = str2double(array4)
+e = str2double(array5)

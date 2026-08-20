@@ -1,0 +1,26 @@
+### MATLAB core artifacts
+resources/
+.DS_Store
+*.asv
+*.m~
+*.autosave
+*.p
+*.mex* 
+
+### Simulink artifacts
+
+*.slx.r*
+*.mdl.r*
+*.slxc 
+
+### Generated directories
+
+slprj/
+codegen/
+sccprj/ 
+
+### Packaging and toolboxes
+
+*.mlappinstall
+*.mltbx
+*.ctf

@@ -1,0 +1,10 @@
+prompt = "What is the first length of the triangle? ";
+a = input(prompt);
+prompt = "What is the second length of the triangle? ";
+b = input(prompt);
+prompt = "What is the third length of the triangle? ";
+c = input(prompt);
+s = (a+b+c)/2;
+Area = sqrt(s * (s - a) * ( s- b) * (s - c));
+str = ['The area of the triangle is ' num2str(Area)];
+disp(str);
